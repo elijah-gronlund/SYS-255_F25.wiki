@@ -25,6 +25,8 @@ Before launching My Fire wall I need to go to Hardware and assign net0 to WAN!
 
 and I need to assign net1 to LAN I also took note of there Mac addresses 
 
+<img width="870" height="256" alt="{726DD129-0B6D-48C7-BD1C-AEB0AC4B50B0}" src="https://github.com/user-attachments/assets/3414c9e7-4210-4f0e-91d0-412e28761761" />
+
 net0 IP BC:24:11:DA:39:83
 
 net1 IP BC:24:11:8F:86:21
