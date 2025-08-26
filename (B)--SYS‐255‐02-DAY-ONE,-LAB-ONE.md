@@ -16,3 +16,13 @@ I am meant to create a Firewall and configure two subnets 10.0.17.0/24 WAN and 1
 WAN MAC should Be B 
 
 LAN MAC should be C 
+
+Set up your WKS first on Proxmox and change it to you're name and make sure its on LAN
+
+
+Before launching My Fire wall I need to go to Hardware and assign net0 to WAN and I need to assign net1 to LAN I also took note of there Mac addresses 
+
+net0 IP BC:24:11:DA:39:83
+
+net1 IP BC:24:11:8F:86:21
+
