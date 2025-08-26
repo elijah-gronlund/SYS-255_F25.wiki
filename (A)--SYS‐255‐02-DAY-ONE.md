@@ -11,3 +11,9 @@ LAN = Local Area network
 
 Firewall Prevents - Network access you control ins and outs 
 
+Gateway - have to go through a gateway to get off of a subnet or on one EVERY NETWORK HAS 1
+
+Total available Ip's on a /24 is 0-255 
+One is reserved for the gateway, 
+One is reserved for the broadcast 
+
