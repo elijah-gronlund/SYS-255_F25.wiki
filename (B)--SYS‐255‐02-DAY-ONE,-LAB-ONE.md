@@ -19,8 +19,9 @@ LAN MAC should be C
 
 Set up your WKS first on Proxmox and change it to you're name and make sure its on LAN
 
+Before launching My Fire wall I need to go to Hardware and assign net0 to WAN!
 
-Before launching My Fire wall I need to go to Hardware and assign net0 to WAN![alt](<img width="847" height="217" alt="{6C6B547D-E9DD-4B9F-934A-90A770CDE385}" src="https://github.com/user-attachments/assets/2173dadf-936d-4a71-8cef-ec465fafad65" />)
+<img width="847" height="217" alt="{6C6B547D-E9DD-4B9F-934A-90A770CDE385}" src="https://github.com/user-attachments/assets/8640d093-3d73-4673-8e84-0b932f00f2a3" />
 
 and I need to assign net1 to LAN I also took note of there Mac addresses 
 
