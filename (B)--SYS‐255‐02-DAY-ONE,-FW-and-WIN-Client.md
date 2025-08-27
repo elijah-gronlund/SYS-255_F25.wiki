@@ -33,8 +33,16 @@ Here I can see both of the MAC addresses
 
 <img width="564" height="126" alt="image" src="https://github.com/user-attachments/assets/32ff0714-895f-4bbc-80c4-692d356a11ee" />
 
+Currently My NET0 is set to LAN 
+
+And my NET1 is set to WAN 
 
 DO NOT SET UP VLANS YET
+
+Since again mine are flipped I have to make sure I doing the correct wiring from WAN to WAN and LAN to LAN 
+
+<img width="991" height="531" alt="image" src="https://github.com/user-attachments/assets/48ed5f32-a7e8-4edb-9d59-c66b38f8d993" />
+
 
  
 
