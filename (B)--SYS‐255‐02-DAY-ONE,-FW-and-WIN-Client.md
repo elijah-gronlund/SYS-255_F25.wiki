@@ -43,6 +43,13 @@ Since again mine are flipped I have to make sure I doing the correct wiring from
 
 <img width="991" height="531" alt="image" src="https://github.com/user-attachments/assets/48ed5f32-a7e8-4edb-9d59-c66b38f8d993" />
 
+Once you have properly configured your WAN and LAN you may Proceed 
 
+<img width="380" height="90" alt="image" src="https://github.com/user-attachments/assets/4324f350-1bda-490b-bc31-394823d718d0" />
+
+
+Once that is complete and we have successfully assigned out proper network interfaces it should bring us right back to the options page.
  
+<img width="932" height="316" alt="image" src="https://github.com/user-attachments/assets/5c0609d2-4a9c-4169-8a9a-68243376c88e" />
 
+From here we now need to set up our IP's to ensure that our networks can communicate. 
