@@ -31,6 +31,8 @@ Once this is done I can use the Option 1 to reassign My network interfaces, maki
 
 Here I can see both of the MAC addresses 
 
+<img width="564" height="126" alt="image" src="https://github.com/user-attachments/assets/32ff0714-895f-4bbc-80c4-692d356a11ee" />
+
 
 DO NOT SET UP VLANS YET
 
