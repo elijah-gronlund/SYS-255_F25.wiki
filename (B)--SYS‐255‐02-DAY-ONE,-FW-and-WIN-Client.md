@@ -59,3 +59,15 @@ You can do this by selecting option two "Set interfaces IP addresses"
 <img width="1112" height="673" alt="image" src="https://github.com/user-attachments/assets/67d80e39-dc9d-4903-b109-56bf67fa1edf" />
 
 Then proceed to select your WAN interface and set its IP to the one that Joe Eastman has assigned you in the Networking Ip spreadsheet. Make sure that you DO NOT CONFIGURE WITH DHCP. My IP I was assigned was 10.0.17.103
+
+After this I need to set my Subnet mask. For this firewall that will be a 24 bit subnet mask. 
+
+<img width="602" height="131" alt="image" src="https://github.com/user-attachments/assets/c2957594-8495-4c12-aa39-b3f045fd5d82" />
+
+<img width="904" height="169" alt="image" src="https://github.com/user-attachments/assets/45c74f68-1a37-4496-899e-17d539a75794" />
+
+Then we have to designate an upstream gateway address. 
+We will be using 10.0.17.2
+
+<img width="1112" height="657" alt="image" src="https://github.com/user-attachments/assets/9d01335f-bc81-4f4a-b0db-9efaedf84183" />
+
