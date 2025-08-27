@@ -69,5 +69,11 @@ After this I need to set my Subnet mask. For this firewall that will be a 24 bit
 Then we have to designate an upstream gateway address. 
 We will be using 10.0.17.2
 
-<img width="1112" height="657" alt="image" src="https://github.com/user-attachments/assets/9d01335f-bc81-4f4a-b0db-9efaedf84183" />
+<img width="1104" height="651" alt="image" src="https://github.com/user-attachments/assets/e48cc102-d5b7-4a15-bede-e55e28d3dbd9" />
 
+Make sure that you set this as your default gateway, after that is done, if prompted about IPv6 and DHCP6 say no.
+Then press enter when asked to input an IPv6 address to skip it
+make sure the DHCP server is not enabled 
+and do not revert to HTTP for web configuration protocol we want to use secure https
+
+Once that is all done press enter and you will be set back at the main menu.
