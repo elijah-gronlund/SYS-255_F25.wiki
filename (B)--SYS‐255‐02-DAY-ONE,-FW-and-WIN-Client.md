@@ -53,3 +53,9 @@ Once that is complete and we have successfully assigned out proper network inter
 <img width="932" height="316" alt="image" src="https://github.com/user-attachments/assets/5c0609d2-4a9c-4169-8a9a-68243376c88e" />
 
 From here we now need to set up our IP's to ensure that our networks can communicate. 
+
+You can do this by selecting option two "Set interfaces IP addresses" 
+
+<img width="1112" height="673" alt="image" src="https://github.com/user-attachments/assets/67d80e39-dc9d-4903-b109-56bf67fa1edf" />
+
+Then proceed to select your WAN interface and set its IP to the one that Joe Eastman has assigned you in the Networking Ip spreadsheet. Make sure that you DO NOT CONFIGURE WITH DHCP. My IP I was assigned was 10.0.17.103
