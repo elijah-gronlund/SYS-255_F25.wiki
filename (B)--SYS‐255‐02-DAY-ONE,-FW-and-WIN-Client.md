@@ -23,9 +23,16 @@ and I need to assign net1 to LAN I also took note of there Mac addresses
 
 <img width="870" height="256" alt="{726DD129-0B6D-48C7-BD1C-AEB0AC4B50B0}" src="https://github.com/user-attachments/assets/3414c9e7-4210-4f0e-91d0-412e28761761" />
 
-net0 IP BC:24:11:DA:39:83
+After they both have been assigned I took note of each of there MAC addresses so I could easily identify them down the road net0 IP BC:24:11:DA:39:83
 
-net1 IP BC:24:11:8F:86:21
+Same thing here the MAC address for my other network adapter for later net1 IP BC:24:11:8F:86:21
+
+Once this is done I can use the Option 1 to reassign My network interfaces, making sure to double check the MAC addresses since my NET0 and NET1 are flipped
+
+Here I can see both of the MAC addresses 
 
 
+DO NOT SET UP VLANS YET
+
+ 
 
