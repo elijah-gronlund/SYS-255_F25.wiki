@@ -112,3 +112,5 @@ From here select IPv4
 
 From here on out you need to make sure to set up the proper IP Subnet mask as well as the default gateway and DNS 
 
+<img width="379" height="443" alt="image" src="https://github.com/user-attachments/assets/106b4974-eae4-45e8-bd23-f267e7d4d064" />
+
