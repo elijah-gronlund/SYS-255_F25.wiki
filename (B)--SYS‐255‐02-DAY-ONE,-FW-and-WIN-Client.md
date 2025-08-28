@@ -110,4 +110,5 @@ Then click on "Properties"
 
 From here select IPv4
 
+From here on out you need to make sure to set up the proper IP Subnet mask as well as the default gateway and DNS 
 
