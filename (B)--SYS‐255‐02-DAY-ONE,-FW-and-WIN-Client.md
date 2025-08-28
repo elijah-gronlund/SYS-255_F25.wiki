@@ -77,3 +77,37 @@ make sure the DHCP server is not enabled
 and do not revert to HTTP for web configuration protocol we want to use secure https
 
 Once that is all done press enter and you will be set back at the main menu. We will be coming back to this later one our Wks is all set up 
+
+Before you launch the workstation make sure that you set the network adapter to LAN 
+
+One you have launched the workstation, on the windows search bar in the bottom left type 
+
+lusrmgr.msc 
+
+this will take you to where you can create new users and groups 
+
+from hear right click to create a new user, after that select that user and make them an administrator. 
+
+<img width="682" height="607" alt="image" src="https://github.com/user-attachments/assets/931654e0-6a33-4f60-a644-e3c4ea017f02" />
+
+After this you have just created a local administrator
+
+Now you need to modify the network settings select "open network & internet settings" 
+
+<img width="302" height="131" alt="image" src="https://github.com/user-attachments/assets/f0748c4d-1ebf-482d-98b3-dee4695bbc67" />
+ 
+Then select "Change adapter options" 
+
+<img width="448" height="258" alt="image" src="https://github.com/user-attachments/assets/459834e7-4cee-4ded-a1cc-e99836c53c05" />
+
+Then after that select "Ethernet"
+
+<img width="675" height="570" alt="image" src="https://github.com/user-attachments/assets/38a33d3f-15f2-4010-931d-841cb52db4e2" />
+
+Then click on "Properties"
+
+<img width="398" height="470" alt="image" src="https://github.com/user-attachments/assets/7ff3c389-d73b-4d49-a448-c1f5095dba37" />
+
+From here select IPv4
+
+
