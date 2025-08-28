@@ -76,4 +76,4 @@ Then press enter when asked to input an IPv6 address to skip it
 make sure the DHCP server is not enabled 
 and do not revert to HTTP for web configuration protocol we want to use secure https
 
-Once that is all done press enter and you will be set back at the main menu.
+Once that is all done press enter and you will be set back at the main menu. We will be coming back to this later one our Wks is all set up 
