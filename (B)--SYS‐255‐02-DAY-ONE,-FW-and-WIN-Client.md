@@ -152,3 +152,6 @@ LEAVE THE OVERIDE BOX CHECKED
 
 For this simply uncheck the box RFC1918
 
+<img width="518" height="121" alt="image" src="https://github.com/user-attachments/assets/d4bd628d-1dd5-40fb-b92d-a59c9e84b00b" />
+
+
