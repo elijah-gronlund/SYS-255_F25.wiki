@@ -154,4 +154,7 @@ For this simply uncheck the box RFC1918
 
 <img width="518" height="121" alt="image" src="https://github.com/user-attachments/assets/d4bd628d-1dd5-40fb-b92d-a59c9e84b00b" />
 
+Now to ensure that this works to do so we are going to go to our firewall and ping champlain 1 
+<img width="518" height="121" alt="image" src="https://github.com/user-attachments/assets/d984a799-fbb7-42a9-b66f-4fa04ac53cfd" />
+
 
