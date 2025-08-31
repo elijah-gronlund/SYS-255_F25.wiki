@@ -134,3 +134,21 @@ From here on out you need to make sure to set up the proper IP Subnet mask as we
 
 <img width="379" height="443" alt="image" src="https://github.com/user-attachments/assets/106b4974-eae4-45e8-bd23-f267e7d4d064" />
 
+Now you should be able to go to your WKS and access the 10.0.5.2 IP 
+
+<img width="683" height="478" alt="image" src="https://github.com/user-attachments/assets/d7ba3e37-e1bf-4e7c-97c9-72340e8386df" />
+
+From here use the password for pfsense from default passwords then breeze throw the wizard setup 
+
+<img width="510" height="215" alt="image" src="https://github.com/user-attachments/assets/ebaa58ea-95e2-4593-bf22-d99b42a1ed6f" />
+
+<img width="488" height="112" alt="image" src="https://github.com/user-attachments/assets/e65b7be0-2325-49dd-93ff-e0f1f828d7c3" />
+<img width="199" height="43" alt="image" src="https://github.com/user-attachments/assets/0539d527-0ff5-4d93-be65-6dd515380bef" />
+<img width="398" height="92" alt="image" src="https://github.com/user-attachments/assets/37de0f60-a374-49e7-a7f7-f5061561a2e0" />
+
+LEAVE THE OVERIDE BOX CHECKED 
+
+<img width="558" height="108" alt="image" src="https://github.com/user-attachments/assets/eb590ae8-1a57-4282-a84f-3f1853746c12" />
+
+For this simply uncheck the box RFC1918
+
