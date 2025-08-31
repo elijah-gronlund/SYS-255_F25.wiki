@@ -162,3 +162,8 @@ to get out of this simply type exit to return to the main menu
 after this go to your workstation launch powershell and use the commands whoami, hostname, ping -n 1 google.com and ipconfig /all 
 
 then navigate to cmd on the wks01 and run tracert -h 3 champlain.edu 
+
+this shows you what hops are made to get out of your bunker to get there 
+<img width="422" height="126" alt="image" src="https://github.com/user-attachments/assets/fe810d6a-154a-4b5d-b40a-aefd21f892bf" />
+
+From LAN to WAN to the cyber.local network 
