@@ -159,4 +159,6 @@ Now to ensure that this works to do so we are going to go to our firewall and pi
 
 to get out of this simply type exit to return to the main menu
 
+after this go to your workstation launch powershell and use the commands whoami, hostname, ping -n 1 google.com and ipconfig /all 
 
+then navigate to cmd on the wks01 and run tracert -h 3 champlain.edu 
