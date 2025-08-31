@@ -78,11 +78,20 @@ and do not revert to HTTP for web configuration protocol we want to use secure h
 
 Once that is all done press enter and you will be set back at the main menu. 
 
-Now that we are back at the Main menu we need to ()
+Now that we are back at the Main menu we need to Configure our LAN network 
 
-We will be coming back to this later one our Wks is all set up 
+<img width="871" height="121" alt="image" src="https://github.com/user-attachments/assets/7bdea232-1844-420e-938d-80acbd19c08e" />
+(ALSO I HAD TO SWITCH THE NAMES TO MAKE THIS SMOOTHER) 
+(I ALSO SWITCHED THE MODEL OF BOTH NETWORK DRIVERS) 
+
+<img width="769" height="222" alt="image" src="https://github.com/user-attachments/assets/3e760ae1-8dc4-4cf9-a9d7-c2784da669a5" />
+
+<img width="734" height="195" alt="image" src="https://github.com/user-attachments/assets/ffee1fe1-1daf-4236-a65a-040c0ab22b8f" />
+
+(This was all done due to an issue with not being able to connect to my 10.0.5.2 IP address from my work station, however at the end of the day I found out that I simply didn't set up my LAN so we are doing that now.)
 
 Before you launch the workstation make sure that you set the network adapter to LAN 
+
 
 One you have launched the workstation, on the windows search bar in the bottom left type 
 
