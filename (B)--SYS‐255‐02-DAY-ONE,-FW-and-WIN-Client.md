@@ -92,6 +92,13 @@ Now that we are back at the Main menu we need to Configure our LAN network
 
 Before you launch the workstation make sure that you set the network adapter to LAN 
 
+<img width="871" height="480" alt="image" src="https://github.com/user-attachments/assets/1fa40139-b69f-40d1-9901-bb2598ed2933" />
+
+Do not configure with DHCP and use the network IP of 10.0.5.2 and a subnet mask of 24, From here do not use upstream gateway just press enter and refuse DHCP and HTTP. 
+
+<img width="954" height="156" alt="image" src="https://github.com/user-attachments/assets/76cff86a-0176-4196-974d-48956306cbcb" />
+
+We will be coming back to this later once our Wks is all set up 
 
 One you have launched the workstation, on the windows search bar in the bottom left type 
 
