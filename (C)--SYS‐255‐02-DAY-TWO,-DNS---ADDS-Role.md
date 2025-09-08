@@ -70,5 +70,14 @@ With the address 10.0.5.5 and the same naming scheme as you did with the others
 
 Then once you are done you should have something that looks like this 
 
+<img width="647" height="443" alt="{DF0A8E2B-9755-4C2E-BA89-0FCBDB4D093C}" src="https://github.com/user-attachments/assets/0cccbc94-7e36-4cf6-bf7c-c444752d1d9c" />
 
+once this is done we are going to add some users 
 
+<img width="841" height="547" alt="{4CC2AAD3-E714-4AD8-B54C-65869E8B8A0D}" src="https://github.com/user-attachments/assets/9488f00e-3baa-4e51-9c31-4ee7140c181b" />
+ 
+Now we need to add a named domain admin account and a named non-privileged domain user account
+
+<img width="318" height="36" alt="{DC875A18-2557-4866-A251-AA8F238ABA4D}" src="https://github.com/user-attachments/assets/dd3c7970-81c6-467c-8423-e81d68a3785e" />
+
+Once this is done one account you should have added to the domain admins group and the other should just be a basic domain user 
