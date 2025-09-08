@@ -40,7 +40,35 @@ Then after that install the active directory and domain service
 
 <img width="768" height="525" alt="image" src="https://github.com/user-attachments/assets/e2c15623-c724-41cb-9af7-a54df72a2480" />
 
+once this is complete log into your new admin domain account and open the dns manager this can be done by right clicking on the domain and selecting "DNS manager"
 
+<img width="813" height="601" alt="{9663AFCD-15A0-47B1-A407-B084F2DA631A}" src="https://github.com/user-attachments/assets/2cbc9076-4e31-4e8b-b102-54ef95608f76" />
+
+From here we are gonna do a reverse look up since our server is pointing to 127.0.0.1
+
+<img width="257" height="410" alt="{0A530266-9E04-415A-AFC3-A8D990618172}" src="https://github.com/user-attachments/assets/75ef7120-0d4b-4389-bb45-8bb2d9533732" />
+
+Select new zone and follow the prompts until you get to this screen 
+
+<img width="629" height="490" alt="{4B1450E0-8D87-4801-B0E2-25E3FDCAD723}" src="https://github.com/user-attachments/assets/b11b6182-d5bb-4dda-addb-2d00c8eed535" />
+
+put in the ip 10.0.5 
+
+then compete the process after this we need to add a forward lookup 
+
+<img width="308" height="487" alt="{2C3A2258-9B21-4EC5-910A-0820CFBA8A20}" src="https://github.com/user-attachments/assets/d971bb23-49b7-4547-9261-023cbb1c42d8" />
+
+select new host (A and AAA) then follow along and input the proper information 
+
+<img width="503" height="449" alt="{1D001ECE-80B9-4AA4-89BC-4953EFCCA86A}" src="https://github.com/user-attachments/assets/1c3fb545-0d18-4691-8bd4-8f843882ab83" />
+
+Once that is finished go to your reverse look up folder and add a new pointer 
+
+<img width="643" height="458" alt="{E94C94C7-A5F7-4564-9371-E6CDE7E5835A}" src="https://github.com/user-attachments/assets/809dfdf2-396e-47d0-aeae-bd7964d690be" />
+
+With the address 10.0.5.5 and the same naming scheme as you did with the others 
+
+Then once you are done you should have something that looks like this 
 
 
 
