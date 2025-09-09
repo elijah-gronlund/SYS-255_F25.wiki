@@ -45,5 +45,7 @@ Gentoo is a very customizable OS you have to know what your doing OG Linux Lots 
 
 ***
 
-(if getting a lot of file directory not found check what directory your in with the command PWD)
+If getting a lot of file directory not found check what directory your in with the command PWD
+The history | head -n 10 will pull up my last ten commands it is very useful for troubleshooting 
+
 
