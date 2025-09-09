@@ -90,3 +90,13 @@ From here join them to the domain using your domain admin account
 
 <img width="512" height="477" alt="{70279FC2-064D-4117-B68F-C0CAA84F608E}" src="https://github.com/user-attachments/assets/6cbbd7e7-fde8-4278-8bea-6bd41a46dc91" />
 
+After this I had to restart my computer then I logged into my basic domain user account 
+
+<img width="315" height="394" alt="{9CCECB60-C988-4630-9B8E-E09F92B63C4B}" src="https://github.com/user-attachments/assets/6d7bd5f8-eed4-4eda-90f0-92e66459ba23" />
+
+I also went and did a few nslookup commands as well as whoami and hostname for deliverables as well as to make sure everything was configured properly.
+
+congratulations for joining your workstation to your domain 
+
+<img width="626" height="444" alt="{9055A06C-2B6E-4699-B965-3B3C89643CB0}" src="https://github.com/user-attachments/assets/c02b4238-a1c5-4b7a-a821-64f6e1f2c994" />
+
