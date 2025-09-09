@@ -81,3 +81,12 @@ Now we need to add a named domain admin account and a named non-privileged domai
 <img width="318" height="36" alt="{DC875A18-2557-4866-A251-AA8F238ABA4D}" src="https://github.com/user-attachments/assets/dd3c7970-81c6-467c-8423-e81d68a3785e" />
 
 Once this is done one account you should have added to the domain admins group and the other should just be a basic domain user 
+
+Now we have to prep our workstation to join our domain first change the dns to be our ad01
+
+<img width="420" height="517" alt="{6CA0942E-44E3-4038-AAFA-70D48D185E3C}" src="https://github.com/user-attachments/assets/e33821fa-bb5f-4ec8-9072-15963fb16438" />
+
+From here join them to the domain using your domain admin account 
+
+<img width="512" height="477" alt="{70279FC2-064D-4117-B68F-C0CAA84F608E}" src="https://github.com/user-attachments/assets/6cbbd7e7-fde8-4278-8bea-6bd41a46dc91" />
+
