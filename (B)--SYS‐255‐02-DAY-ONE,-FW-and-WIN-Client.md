@@ -1,6 +1,8 @@
 
 <img width="871" height="711" alt="image" src="https://github.com/user-attachments/assets/db2b3169-735a-4508-8d6b-e80f79e03892" />
 
+# LAB 1 
+
 LAN Local Area network 
 WAN None local network public network no filter 
 
