@@ -10,9 +10,9 @@ First thing we need to do is create a user and add it to the wheel group which i
 
 Here are the following commands for adding the user 
 
-* sudo useradd -m username
-* sudo passwd username
-* sudo usermod -aG wheel username
+* sudo useradd -m elijah-adm
+* sudo passwd elijah-adm
+* sudo usermod -aG wheel elijah-adm
 
 after this make sure to switch to this user using the command 
 
@@ -100,9 +100,9 @@ Some there commands of note that I think are important or are just interesting c
 * **exit** Logouts of the current user.
 * **whoami** Displays current user.
 
-Most useful command to se configs 
+Most useful command 
 
-* **sudo ip addr show**
+* **sudo ip addr show** This command shows your current network configurations 
 
 Credit for Linux commands to :Savannahc502 GitHub and Jaccob-greely GitHub 
 As well as simple google searches 
