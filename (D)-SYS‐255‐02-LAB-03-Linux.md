@@ -70,7 +70,7 @@ The next two commands are used to display your bash history which has positive a
 
 *** 
 
-Some there commands of note that I think are important are as follows 
+Some there commands of note that I think are important or are just interesting commands are the following 
 
 * Use the **history | head -n 10** command to list out the previous 10 commands in the system.
 * **_ls -la ~_** Lists the hidden files of the home directory
@@ -100,3 +100,6 @@ Some there commands of note that I think are important are as follows
 * **exit** Logouts of the current user.
 * **whoami** Displays current user.
 
+
+Credit for Linux commands to :Savannahc502 GitHub and Jaccob-greely GitHub 
+As well as simple google searches 
