@@ -100,6 +100,9 @@ Some there commands of note that I think are important or are just interesting c
 * **exit** Logouts of the current user.
 * **whoami** Displays current user.
 
+Most useful command to se configs 
+
+* **sudo ip addr show**
 
 Credit for Linux commands to :Savannahc502 GitHub and Jaccob-greely GitHub 
 As well as simple google searches 
