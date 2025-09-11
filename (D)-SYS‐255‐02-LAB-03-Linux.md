@@ -79,23 +79,23 @@ Some there commands of note that I think are important are as follows
 * **history -c && history -w** Clears the current session's history and rewrites it.
 * **rm ~/.bash.history.** Removes the user's entire home bash file.
 * **rmdir** Removes the given directory
-* **df ** Displays disk space information from the files
-* **kill ** Will stop a process immediately.
-* **alias ** Used to replace a word with another string (like creating your own shortcuts in Linux)
-* **fortune ** Shows silly fortunes for you, at random.
+* **df** Displays disk space information from the files
+* **kill** Will stop a process immediately.
+* **alias** Used to replace a word with another string (like creating your own shortcuts in Linux)
+* **fortune** Shows silly fortunes for you, at random.
 * **lsblk** Shows a tree structure of the available devices on the system.
 * **mount** Attaches a file system or device to a directory in the Linux file hierarchy.
 * **pwd** Shows the current directory
 * **cd** Changes the directory. When using this command, you navigate up to different * directories.
 * **cd /home or _cd ~_** Brings you to the home directory
 * **cd ..** Brings you to the parent directory relative to where you are in the directory structure.
-* **ls -l ** Lists information about the files and directories in the current directory.
-* **man hier ** Displays the manual for the file hierarchies and directories, and their purposes.
-* **man ** Displays the manual page for a given command (follow man with the name of the command you want to learn more about).
+* **ls -l** Lists information about the files and directories in the current directory.
+* **man hier** Displays the manual for the file hierarchies and directories, and their purposes.
+* **man** Displays the manual page for a given command (follow man with the name of the command you want to learn more about).
 * **mkdir** Makes a new directory.
 * **yum install** will install a packet that you tell the PowerShell to install.
-* ** sudo Superuser do,** elevates permissions of the user as a "one time" thing.
-* ** groups **Shows the groups that the current user is a member of.
+* **sudo Superuser do,** elevates permissions of the user as a "one time" thing.
+* **groups** Shows the groups that the current user is a member of.
 * **sudo -i** Allows you to act as the root user for a longer amount of time
 * **exit** Logouts of the current user.
 * **whoami** Displays current user.
