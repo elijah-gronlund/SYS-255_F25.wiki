@@ -34,6 +34,16 @@ then we can set up the network configurations I just used commands for this
 * sudo nmcli con mod ens18 ipv4.dns-search elijah.local 
 * sudo nmcli con mod ens18 ipv4.method manual
 
+***
+You can also do it the normal proper way via nmuti
+from here select edit connection 
+then change the ipv4 address to manual
+Set the IP, default gateway, DNS, Subnet Mask and make sure to search for your domain. 
+then make sure your hostname is set
+then use the command systemctl restart network 
+then you should be all set
+
+
 after that to make sure you did it correctly 
 
 * ping google.com 
