@@ -78,4 +78,4 @@ Now type exit to get out of the directory and exit again to get out of putty
 *** 
 ## Wks
 ***
-Log into your workstation as a privileged user, Then go to network settings =, network adapter, properties, IPv4, then change it to Dynamic so it obtains an IP automatically 
+Log into your workstation as a privileged user, Then go to network settings =, network adapter, properties, IPv4, then change it to "Obtain IP address automatically" also change the DNS so it is "Obtain DNS server automatically" Then you are all done, I hope it works. 
