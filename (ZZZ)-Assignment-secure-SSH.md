@@ -15,3 +15,9 @@ Do the following commands in order to be able to edit the file
 <img width="148" height="81" alt="image" src="https://github.com/user-attachments/assets/bca5a7bb-1c4b-428c-9f4e-f32e36b45d9c" />
 
 Now you should not be able to log into root over ssh
+
+Difference between 
+/var/log/btmp and journalctl -u sshd
+
+/var/log/btmp is binary and it exclusivly records failed login attempts from anywhere on the services or system. It cannot be read unless you use the command lastb. 
+
