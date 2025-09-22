@@ -19,5 +19,5 @@ Now you should not be able to log into root over ssh
 Difference between 
 /var/log/btmp and journalctl -u sshd
 
-/var/log/btmp is binary and it exclusivly records failed login attempts from anywhere on the services or system. It cannot be read unless you use the command lastb. 
+/var/log/btmp is binary and it exclusively records failed login attempts from anywhere on the services or system. It cannot be read unless you use the command lastb. It also only shows the failed login attempts, so it is good if you only need to see failed logins however otherwise it is not the best. Journalctl -u sshd tells you everything about the login attempts so it is much better for seeing everything about the login attempts and why they went wrong. This can be useful for any troubleshooting with passwords or accounts I believe.
 
