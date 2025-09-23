@@ -26,3 +26,7 @@ charlie bob and fred are all going into the marketing group
 * sudo usermod -a -G marketing fred 
 
 alice still needs to be put into a group so she goes into management 
+
+sudo usermod -a -G management alice 
+
+-a appends 
