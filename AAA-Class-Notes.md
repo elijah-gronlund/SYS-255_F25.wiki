@@ -31,7 +31,7 @@ GPOs are applied with Computer settings
 
 ***
 
-In every AD Domain there are two defau;lt GPOs 
+In every AD Domain there are two default GPOs 
 
 Default domain policy 
 affects every object in the domain 
@@ -41,3 +41,11 @@ Group policy management GUI edits group policy on a server to apply to other mac
 gpedit: edits gp policy 
 gpresults: display gp policy 
 
+***
+
+Folders that are normal are containers
+
+Folders with little boxes are OUs
+
+1. build local vm on own home hardware, install all local hardware make our system again. 
+2. do a bunch more snapshots 
