@@ -21,3 +21,23 @@ Domain level
 -----computers OU 
 -----Users OU
 -----Groups OU
+
+
+*** 
+
+group policy objects GPO's are assigned to OUs that contain users or computers in them. 
+
+GPOs are applied with Computer settings 
+
+***
+
+In every AD Domain there are two defau;lt GPOs 
+
+Default domain policy 
+affects every object in the domain 
+
+Group policy management GUI edits group policy on a server to apply to other machines.
+
+gpedit: edits gp policy 
+gpresults: display gp policy 
+
