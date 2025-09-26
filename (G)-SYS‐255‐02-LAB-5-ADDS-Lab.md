@@ -15,4 +15,7 @@ We also made a group called Custom desktop, which alice and bob are apart of. On
 ***
 Group Policy can be found on your AD under server managers in tools. 
 
-Once I was there under the SYS-255 folder I made a new GPO called sys255-desktop,
+Once I was there under the SYS-255 folder I made a new GPO called sys255-desktop, then click on sys255-desktop 
+
+First thing we need to do is add our group to the scope of this group policy 
+add custom-desktop to the groups affected adn remove authenticated users.
