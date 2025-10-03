@@ -15,6 +15,9 @@ Welcome to the SYS-255_F25 wiki!
 
 ## Assignments 
 
+[Linux File Permissions](https://github.com/elijah-gronlund/SYS-255_F25/wiki/ZZZ-Assignment-Linux-file-permissions)
+
+[Secure SSH](https://github.com/elijah-gronlund/SYS-255_F25/wiki/ZZZ-Assignment-secure-SSH)
 
 ***
 
