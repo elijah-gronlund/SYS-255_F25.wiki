@@ -21,8 +21,12 @@ Welcome to the SYS-255_F25 wiki!
 
 ## Other 
 
-[Day One Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/(A)--SYS%E2%80%90255%E2%80%9002-DAY-ONE)
+[Class One Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/(A)--SYS%E2%80%90255%E2%80%9002-DAY-ONE)
 
-[Day Two Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA--SYS%E2%80%90255%E2%80%9002-DAY-TWO-Class-Notes)
+[Class Two Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA--SYS%E2%80%90255%E2%80%9002-DAY-TWO-Class-Notes)
+
+[Class Three Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-SYS-255%E2%80%9002-DAY-THREE-Class-Notes-9%E2%80%909%E2%80%9025)
+
+[Joes Lecture](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Joe-Eastman-Lecture-to-me-after-class-about-NCAE,-and-scripting)
 
 [Miscellaneous Notes ](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-Class-Notes)
