@@ -28,5 +28,8 @@ After this domain Join the Box Pretty simple
 
 * Once that has finished installing then we need to add a server to our server manager 
 
+<img width="727" height="510" alt="image" src="https://github.com/user-attachments/assets/805256a4-6a5b-4653-9e3a-b23c3bfc83c7" />
+
+
 
 
