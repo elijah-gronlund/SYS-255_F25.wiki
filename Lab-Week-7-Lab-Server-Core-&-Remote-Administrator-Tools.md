@@ -88,6 +88,9 @@ After this domain Join the Box Pretty simple
 
 ***
 
+- In order to test if you have access to the share in file share navigate to 
+> - \\fs01-elijah 
+- as one of the users or accounts with access
 
 
 
