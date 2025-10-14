@@ -8,4 +8,24 @@ In this lab we are adding and configuring a new box, this box will be a File sha
 ### First steps
 
 > - First Make sure that you have the proper network configurations Its on the LAN and its using e1000.
-> - 
+> - Then log into the Admin account and reset the administrator password
+> - Set up the network configurations
+* If you run into an error 83, about a failure to release DHCP when you set DNS follow this [Video Guide](https://www.youtube.com/watch?app=desktop&v=Gm-jE_4E7Y0) it covers the issue.
+
+After this domain Join the Box Pretty simple
+
+<img width="603" height="371" alt="image" src="https://github.com/user-attachments/assets/3d19c97d-a6f4-4d2d-97ac-f4e610458e03" />
+
+*** 
+
+### Next Steps
+
+***
+
+* We need to install file service resource manager tools So we can manage our file services 
+
+<img width="485" height="448" alt="image" src="https://github.com/user-attachments/assets/748429f6-ce15-496c-8efc-40bf9a906945" />
+
+* Once that has finished installing then we need to add a server to our server manager 
+
+
