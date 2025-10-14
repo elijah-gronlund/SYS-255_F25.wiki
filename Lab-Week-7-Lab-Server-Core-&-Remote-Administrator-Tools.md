@@ -92,6 +92,23 @@ After this domain Join the Box Pretty simple
 > - \\fs01-elijah 
 - as one of the users or accounts with access
 
+***
+
+## Mapping a Network drive via Group Policy 
+
+***
+
+- Open Group policy management 
+- Expand your forest until you get to your Domain then right click on it and 
+> - Create a GPO in this domain, link it here
+> - Name the GPO then click ok 
+> - After this find your newly made GPO and right click to edit it
+  > - Now expand the Preferences > windows settings > select drive mapping
+  > - Now right click the blank setting select New > Mapped Drive 
+  > - From the dropdown choose create, Check the recurrent box
+ 
+
+
 
 
 
