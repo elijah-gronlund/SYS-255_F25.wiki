@@ -100,13 +100,38 @@ After this domain Join the Box Pretty simple
 
 - Open Group policy management 
 - Expand your forest until you get to your Domain then right click on it and 
-> - Create a GPO in this domain, link it here
+> - Create a GPO in this domain under the SYS-255 OU, link it here
 > - Name the GPO then click ok 
 > - After this find your newly made GPO and right click to edit it
   > - Now expand the Preferences > windows settings > select drive mapping
   > - Now right click the blank setting select New > Mapped Drive 
-  > - From the dropdown choose create, Check the recurrent box
- 
+  > - From the dropdown choose create, Check the Reconnect box, Label the drive, And select a drive letter (I did A)
+  > - In the Hide/Show this drive select "show this drive" Leave Hide/Show all drives as "no Change" 
+  
+
+- In the new drive Properties window we are still in 
+
+<img width="719" height="437" alt="image" src="https://github.com/user-attachments/assets/41a44c7d-afc2-443e-85a7-115435c00923" />
+
+- Click on the common tab at the top 
+> - then check the box "Item -level targeting 
+> - then click the targeting box 
+> - a new window will pop up called Targeting editor
+> - Click new Item it is a dropdown menu 
+> - Select Security Group 
+> - In the groups section designate the path Sales-Users
+> - Once that is done Click ok to close both windows 
+
+### The group policy has to be under the folder or group in which is it affecting I think
+
+
+***
+
+### Resources 
+
+https://woshub.com/map-network-drives-shared-folders-gpo/ 
+
+https://activedirectorypro.com/map-network-drives-with-group-policy/
 
 
 
