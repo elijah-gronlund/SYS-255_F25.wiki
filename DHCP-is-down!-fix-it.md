@@ -19,6 +19,12 @@ If done correctly your Server Manager should now look like this.
 
 <img width="630" height="347" alt="{C41E341A-6D91-400A-879A-75CEF7CB51D4}" src="https://github.com/user-attachments/assets/499d615d-34a8-4924-bb14-fc26d2979914" />
 
+*** 
+- Now that DHCP is installed and we have the tools to manage the, we are going to go onto our fs02 and open PowerShell
+
+[This is a guide to set up the DHCP](https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/quickstart-install-configure-dhcp-server?tabs=powershell)
+
+
 
 
 
