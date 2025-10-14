@@ -42,8 +42,52 @@ After this domain Join the Box Pretty simple
 ### Setting up a new group 
 
 * Navigate to Active Directory Users and Computers
-> - Right click on the domain go to New > Groups
-> - Name it `Sales-Users`
+> - Right click on the domain go to New > organizational Unit name it SYS-255
+> - then create three other organizational unit, users, computers, and groups, 
+> - In groups create a folder called Sales-Users 
+> - In users create two accounts alice and, bob 
+> - Then put alice as a member of Sales-Users
+
+
+***
+
+* Once that is done go to you FS and navigate to the command line 
+* Then run the following command 
+
+
+`netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes`
+
+* Now navigate to your AD go to Services and go to File Server Resource Management, To verify everything is correct.
+
+<img width="695" height="504" alt="image" src="https://github.com/user-attachments/assets/380f4c64-50d9-4116-ad72-687f3a827366" />
+
+
+***
+
+# Shares
+
+*** 
+
+* Navigate to the Shares tab on your server manager and right click to create a new share. 
+> - Use SMB quick share option
+> - Choose Fs01 Server 
+> - Leave select by volume alone
+> - Name it sales 
+
+* Now we have local and remote paths to access this share 
+
+<img width="266" height="107" alt="image" src="https://github.com/user-attachments/assets/d0032c5d-e88c-44a1-bb57-38666d11d827" />
+
+### Make sure that at the permissions step to go into Custom permissions 
+
+- That way you will be able to have the proper share settings 
+- Remove access for everyone 
+- Add full access for Sales-Users, and Domain Admins 
+
+<img width="696" height="450" alt="image" src="https://github.com/user-attachments/assets/494ec7b6-49a0-4d82-8cf4-db72f4ec601e" />
+
+***
+
 
 
 
