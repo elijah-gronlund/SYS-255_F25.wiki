@@ -24,7 +24,19 @@ If done correctly your Server Manager should now look like this.
 
 [This is a guide to set up the DHCP](https://learn.microsoft.com/en-us/windows-server/networking/technologies/dhcp/quickstart-install-configure-dhcp-server?tabs=powershell)
 
+First command to do is `Get-DhcpServerInDC` should yield this 
 
+<img width="369" height="118" alt="{18C7A50E-C587-4F20-AB68-E5F33EB5974E}" src="https://github.com/user-attachments/assets/bee74fd1-62e8-459f-86c5-7c89ead180be" />
+
+`Add-DhcpServerv4Scope -Name "workstations" -StartRange 10.0.5.150 -EndRange 10.0.5.175 -SubnetMask 255.255.255.0`
+
+Once this command is finished go onto your AD go to your DHCP tab click on fs01 and go to dhcp manager, after that follow these steps 
+
+fs01-elijah.elijah.local > IPv4 > Server options right click > Configure options > add a 003 Router 
+
+- Once that is added we have to configure it, right clickon the router, go to properties, and add the IP address of your DNS server, `10.0.5.2` and apply. 
+
+After that is done you should be all set!
 
 
 
