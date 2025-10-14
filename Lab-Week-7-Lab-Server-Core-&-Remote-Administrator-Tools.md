@@ -31,5 +31,20 @@ After this domain Join the Box Pretty simple
 <img width="727" height="510" alt="image" src="https://github.com/user-attachments/assets/805256a4-6a5b-4653-9e3a-b23c3bfc83c7" />
 
 
+* Once this is complete and it is connected right click on it and go to `add roles and features`
+
+<img width="501" height="451" alt="image" src="https://github.com/user-attachments/assets/61a15c94-b307-499e-b87c-1de1f2584d27" />
+
+* add File Service Resource manager
+
+*** 
+
+### Setting up a new group 
+
+* Navigate to Active Directory Users and Computers
+> - Right click on the domain go to New > Groups
+> - Name it `Sales-Users`
+
+
 
 
