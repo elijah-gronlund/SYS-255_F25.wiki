@@ -11,7 +11,8 @@ Welcome to the SYS-255_F25 wiki!
 * [Lab 4-DHCP](https://github.com/elijah-gronlund/SYS-255_F25/wiki/(E)-SYS%E2%80%90255%E2%80%9002-Lab-4-DHCP)
 
 * [Lab 5-ADDS](https://github.com/elijah-gronlund/SYS-255_F25/wiki/(G)-SYS%E2%80%90255%E2%80%9002-LAB-5-ADDS-Lab)
-***
+
+* [Lab 7- Lab Server Core & Remote Administrator Tools](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Lab-Week-7-Lab-Server-Core-&-Remote-Administrator-Tools)
 
 ## Assignments 
 
@@ -26,13 +27,15 @@ Welcome to the SYS-255_F25 wiki!
 
 ## Other 
 
-* [Class One Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/(A)--SYS%E2%80%90255%E2%80%9002-DAY-ONE)
+* [Class One Notes 8-26-25](https://github.com/elijah-gronlund/SYS-255_F25/wiki/(A)--SYS%E2%80%90255%E2%80%9002-DAY-ONE)
 
-* [Class Two Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA--SYS%E2%80%90255%E2%80%9002-DAY-TWO-Class-Notes)
+* [Class Two Notes 9-2-25](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA--SYS%E2%80%90255%E2%80%9002-DAY-TWO-Class-Notes)
 
-* [Class Three Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-SYS-255%E2%80%9002-DAY-THREE-Class-Notes-9%E2%80%909%E2%80%9025)
+* [Class Three Notes 9-9-25](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-SYS-255%E2%80%9002-DAY-THREE-Class-Notes-9%E2%80%909%E2%80%9025)
 
 * [Class Four Notes 10-7-25](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Class-Notes-10%E2%80%907%E2%80%9025)
+
+* [Class Five Notes 10-14-25](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Notes-10-14)
 
 * [Joes Lecture](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Joe-Eastman-Lecture-to-me-after-class-about-NCAE,-and-scripting)
 
