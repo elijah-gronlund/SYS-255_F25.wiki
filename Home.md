@@ -32,6 +32,8 @@ Welcome to the SYS-255_F25 wiki!
 
 * [Class Three Notes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-SYS-255%E2%80%9002-DAY-THREE-Class-Notes-9%E2%80%909%E2%80%9025)
 
+* [Class Four Notes 10-7-25](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Class-Notes-10%E2%80%907%E2%80%9025)
+
 * [Joes Lecture](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Joe-Eastman-Lecture-to-me-after-class-about-NCAE,-and-scripting)
 
 * [Miscellaneous Notes ](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-Class-Notes)
