@@ -14,7 +14,13 @@
 - `sudo passwd elijah-adm`
 - `sudo usermod -aG wheel elijah-adm`
 - once this is complete I switched to that user and named the host machine
-> - sudo hostnamectl set-hostname web01-elijah
+- `sudo hostnamectl set-hostname web01-elijah`
+
+*** 
+
+Once that is all done I have to set up the network.
+
+
 
  
 
