@@ -19,7 +19,8 @@ Welcome to the SYS-255_F25 wiki!
 
 * [Secure SSH](https://github.com/elijah-gronlund/SYS-255_F25/wiki/ZZZ-Assignment-secure-SSH)
 
-[DHCP Is Down](https://github.com/elijah-gronlund/SYS-255_F25/wiki/DHCP-is-down!-fix-it)
+* [DHCP Is Down](https://github.com/elijah-gronlund/SYS-255_F25/wiki/DHCP-is-down!-fix-it)
+
 ***
 
 
