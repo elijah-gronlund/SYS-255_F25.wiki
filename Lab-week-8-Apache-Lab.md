@@ -162,5 +162,16 @@ First run the following command
 
 Then you are all done!
 
+Deliverable 9
+
+[Configuring Firewall to Allow Incoming DHCP Requests](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-4%3A-DHCP#configuring-firewall-to-allow-incoming-dhcp-requests)
+
+[Oracle: 15.2 Installing the Apache HTTP Server](https://docs.oracle.com/en/operating-systems/oracle-linux/6/admin/install-apache.html)
+
+[RackSpace: Open ports in the Linux firewall to access POP and IMAP mail servers](https://docs.rackspace.com/docs/open-ports-in-the-linux-firewall-to-access-pop-and-imap-mail-servers)
+
+[LinuxConfig: How to open http port 80 in Redhat Linux using firewall-cmd](https://linuxconfig.org/how-to-open-http-port-80-on-redhat-7-linux-using-firewall-cmd)
+
+
 
 
