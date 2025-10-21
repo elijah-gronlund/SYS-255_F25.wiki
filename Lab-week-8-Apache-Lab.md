@@ -20,10 +20,81 @@
 
 Once that is all done I have to set up the network.
 
+Using the command `nmtui` as a root user or elevated user to root I can edit the configs to the correct information.
+
+<img width="772" height="656" alt="image" src="https://github.com/user-attachments/assets/5a079e63-b3ed-4a6f-bef4-6212cfe33a18" />
 
 
- 
+- Once this is done restart the system in order for it to take effect. 
+
+* `systemctl restart network`
+
+You can check to make sure the configs are right by installing and using `ifconfig`
+
+- ifconfig is part of the net-tools package so in order to use it we must intall net-tools
+
+`sudo dnf install net-tools`
 
 
- 
+
+***
+
+* Make sure not to follow the steps for lab two under "DNS and DNS Record Setup" I found Savanah C has a very good documentation for this. [Lab-02](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-2%3A-ADDS-%28Active-Directory-Domain-Services%29#procedure-of-lab-02--server-2019-adds-and-dns)
+
+- Now to test and make sure everything is working properly use the following commands while SSH into web01 from the ad. 
+
+In order to check it works we must install and use nslookup it is apart of the bind-utils package
+
+`sudo dnf install bind-utils`
+
+* `nslookup 10.0.5.10 | grep name`
+* `ping -c1 champlain.edu | grep packet`
+
+<img width="449" height="128" alt="Screenshot 2025-10-20 222254" src="https://github.com/user-attachments/assets/9b64be4b-abaf-4d61-9f9a-1ac96cbf4e67" />
+
+***
+
+After this we need to add some ports to our firewall so we are able to access the Webserver 
+
+Still while SSH into the Web01 
+
+`sudo -i`
+`yum update`
+`yum install httpd`
+
+* once it is installed run these commands 
+
+`firewall-cmd --add-port=80/tcp --permanent`
+`firewall-cmd --add-port=443/tcp --permanent`
+`firewall-cmd --reload`
+
+No we have to enable the service so we can use it (need to be in sudo -i)
+
+`systemctl enable httpd`
+`systemctl start httpd`
+`or systemctl restart httpd`
+
+<img width="312" height="222" alt="Screenshot 2025-10-21 005752" src="https://github.com/user-attachments/assets/17d8f3fb-0244-4165-90a2-8ae4b49d521d" />
+
+- Now that that is complete we should be able to access our webserver from our wks via its hostname 
+
+<img width="409" height="220" alt="Screenshot 2025-10-21 114501" src="https://github.com/user-attachments/assets/00a592af-5e29-443b-93be-3b12004f7241" />
+
+***
+
+### Modify our Apache Web Page 
+
+- First read the message for the administrator 
+`ls /var/www/html`
+`cat /etc/httpd/conf.d/welcome.conf`
+
+- Once you read the file comment it all out 
+
+<img width="868" height="518" alt="image" src="https://github.com/user-attachments/assets/2ab3bb72-13fe-4244-ba85-baaf2b221f4c" />
+
+
+- Then run the following commands to create a homepage for out web page
+
+`cd /var/www/html`
+`vi /var/www/html/index.html`
 
