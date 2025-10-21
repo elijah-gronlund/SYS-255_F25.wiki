@@ -14,6 +14,8 @@ Welcome to the SYS-255_F25 wiki!
 
 * [Lab 7- Lab Server Core & Remote Administrator Tools](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Lab-Week-7-Lab-Server-Core-&-Remote-Administrator-Tools)
 
+* [Lab 8 Apache](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Lab-week-8-Apache-Lab)
+
 ## Assignments 
 
 * [Linux File Permissions](https://github.com/elijah-gronlund/SYS-255_F25/wiki/ZZZ-Assignment-Linux-file-permissions)
