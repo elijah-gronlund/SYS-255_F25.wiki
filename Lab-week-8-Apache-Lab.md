@@ -58,21 +58,30 @@ After this we need to add some ports to our firewall so we are able to access th
 
 Still while SSH into the Web01 
 
-`sudo -i`
-`yum update`
-`yum install httpd`
+- `sudo -i`
+- `yum update`
+- `yum install httpd`
 
-* once it is installed run these commands 
+* once it is installed run these commands  to add the ports to our firewall. 
+* I learned this from the following links 
 
-`firewall-cmd --add-port=80/tcp --permanent`
-`firewall-cmd --add-port=443/tcp --permanent`
-`firewall-cmd --reload`
+[Configuring Firewall to Allow Incoming DHCP Requests](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/Week-4%3A-DHCP#configuring-firewall-to-allow-incoming-dhcp-requests)
+
+[Oracle: 15.2 Installing the Apache HTTP Server](https://docs.oracle.com/en/operating-systems/oracle-linux/6/admin/install-apache.html)
+
+[RackSpace: Open ports in the Linux firewall to access POP and IMAP mail servers](https://docs.rackspace.com/docs/open-ports-in-the-linux-firewall-to-access-pop-and-imap-mail-servers)
+
+[LinuxConfig: How to open http port 80 in Redhat Linux using firewall-cmd](https://linuxconfig.org/how-to-open-http-port-80-on-redhat-7-linux-using-firewall-cmd)
+
+- `firewall-cmd --add-port=80/tcp --permanent`
+- `firewall-cmd --add-port=443/tcp --permanent`
+- `firewall-cmd --reload`
 
 No we have to enable the service so we can use it (need to be in sudo -i)
 
-`systemctl enable httpd`
-`systemctl start httpd`
-`or systemctl restart httpd`
+- `systemctl enable httpd`
+- `systemctl start httpd`
+- `or systemctl restart httpd`
 
 <img width="312" height="222" alt="Screenshot 2025-10-21 005752" src="https://github.com/user-attachments/assets/17d8f3fb-0244-4165-90a2-8ae4b49d521d" />
 
@@ -85,8 +94,8 @@ No we have to enable the service so we can use it (need to be in sudo -i)
 ### Modify our Apache Web Page 
 
 - First read the message for the administrator 
-`ls /var/www/html`
-`cat /etc/httpd/conf.d/welcome.conf`
+- `ls /var/www/html`
+- `cat /etc/httpd/conf.d/welcome.conf`
 
 - Once you read the file comment it all out 
 
@@ -95,8 +104,8 @@ No we have to enable the service so we can use it (need to be in sudo -i)
 
 - Then run the following commands to create a homepage for out web page
 
-`cd /var/www/html`
-`vi /var/www/html/index.html`
+- `cd /var/www/html`
+- `vi /var/www/html/index.html`
 
 <img width="629" height="227" alt="image" src="https://github.com/user-attachments/assets/deed5829-1454-4091-97a5-3752cf8eb092" />
 
@@ -109,8 +118,9 @@ No we have to enable the service so we can use it (need to be in sudo -i)
 
 - First we have to install PHP
 
-`cd /var/www/html`
-`yum install -y php`
-`systemctl restart httpd`
+- `cd /var/www/html`
+- `yum install -y php`
+- `systemctl restart httpd`
+
 
 
