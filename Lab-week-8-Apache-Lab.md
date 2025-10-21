@@ -122,5 +122,29 @@ No we have to enable the service so we can use it (need to be in sudo -i)
 - `yum install -y php`
 - `systemctl restart httpd`
 
+Then in from the `cd /var/www/html` directory run the command `vi /var/www/html/index.php` 
 
+<img width="548" height="174" alt="Screenshot 2025-10-21 135237" src="https://github.com/user-attachments/assets/f39179b9-88f1-4d32-9b57-71e24efe329c" />
 
+That is what I put in my file and it showed the following on my web page 
+
+<img width="387" height="294" alt="Screenshot 2025-10-21 134758" src="https://github.com/user-attachments/assets/1f9175fb-68cf-4432-b0aa-a38787e204b3" />
+
+***
+
+# Linux Domain Join. 
+
+- I struggled a lot on this as well as many other students However I had a huge amount of Help from [Owen Kelly](https://github.com/owenkelly14/SYS255/wiki/Linux-Domain-Join)
+
+First run the following command 
+- `sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+
+- I Tried to use the original domain join command `realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+
+- However it did not work for me and I got an error. Thanks to my peers who previously troubleshooted the issue and documented it I found out that the issue is in a Kerberos file 
+
+- To join my realm I needed to do the following command 
+
+- `vi /etc/krb5.conf` 
+
+<img width="827" height="581" alt="Screenshot 2025-10-21 135429" src="https://github.com/user-attachments/assets/ffe84519-5a5f-4223-a5a9-38e45ba26317" />
