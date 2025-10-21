@@ -148,3 +148,19 @@ First run the following command
 - `vi /etc/krb5.conf` 
 
 <img width="827" height="581" alt="Screenshot 2025-10-21 135429" src="https://github.com/user-attachments/assets/ffe84519-5a5f-4223-a5a9-38e45ba26317" />
+
+
+- once you have completed the configs and everything looks like the above screen shot then you should be able to join the real using the following command 
+
+- `realm join --verbose --user=elijah.gronlund-dom@ELIJAH.LOCAL elijah.local`
+
+* If this does not work then you may need to check case sensitivity. To check if it works use the command `realm list`
+
+- And look on the AD to make sure that WEB01 is in the Domain 
+
+<img width="333" height="306" alt="Screenshot 2025-10-21 135937" src="https://github.com/user-attachments/assets/4e9a13dc-741c-4f66-9cb8-a10ec75faebd" />
+
+Then you are all done!
+
+
+
