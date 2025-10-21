@@ -98,3 +98,19 @@ No we have to enable the service so we can use it (need to be in sudo -i)
 `cd /var/www/html`
 `vi /var/www/html/index.html`
 
+<img width="629" height="227" alt="image" src="https://github.com/user-attachments/assets/deed5829-1454-4091-97a5-3752cf8eb092" />
+
+- Now your webpage should look like this 
+
+<img width="686" height="235" alt="Screenshot 2025-10-21 121504" src="https://github.com/user-attachments/assets/0ba1174a-584b-48b7-86f5-16ffe7540088" />
+
+***
+# PHP scripting  
+
+- First we have to install PHP
+
+`cd /var/www/html`
+`yum install -y php`
+`systemctl restart httpd`
+
+
