@@ -43,4 +43,4 @@ Welcome to the SYS-255_F25 wiki!
 
 * [Miscellaneous Notes ](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-Class-Notes)
 
-[Kubernetes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Kubernetes-night-kubing-my-netes-hardcore)
+* [Kubernetes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Kubernetes-night-kubing-my-netes-hardcore)
