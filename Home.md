@@ -42,3 +42,5 @@ Welcome to the SYS-255_F25 wiki!
 * [Joes Lecture](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Joe-Eastman-Lecture-to-me-after-class-about-NCAE,-and-scripting)
 
 * [Miscellaneous Notes ](https://github.com/elijah-gronlund/SYS-255_F25/wiki/AAA-Class-Notes)
+
+[Kubernetes](https://github.com/elijah-gronlund/SYS-255_F25/wiki/Kubernetes-night-kubing-my-netes-hardcore)
