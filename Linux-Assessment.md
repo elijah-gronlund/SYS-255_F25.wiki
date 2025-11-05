@@ -39,3 +39,6 @@ chown -R apache:apache wiki
 firewall-cmd --add-service=http --permanent && firewall-cmd --reload
 echo "DB: wiki, User: wikiuser, Pass: wikipass"
 ```bash
+
+***
+
