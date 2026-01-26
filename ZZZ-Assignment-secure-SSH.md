@@ -8,7 +8,7 @@ The first thing I have to do to secure SSH. Is to prohibit the log in of root. I
 Do the following commands in order to be able to edit the file 
 
 * sudo -i 
-* vi /etc/ssh/sshd.config
+* vi /etc/ssh/sshd_config
 (In this file set the following to no) 
 * PermitRootLogin :no
 
